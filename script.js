@@ -11,6 +11,7 @@ nav.addEventListener('click', (event) => {
   if (event.target.closest('a')) {
     nav.classList.remove('open');
     menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Abrir menu');
   }
 });
 
